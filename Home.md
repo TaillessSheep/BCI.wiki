@@ -26,14 +26,3 @@
 - Materials:      Some good to know reading materials
 
 
-### Tasks
-- [ ] Signal Acquisition 
-  - [ ] Softwave for the g.tech headset 
-  - [X] Data transition between Python and MATLAB (for EPOC+ headset)
-- [ ] Signal Processing
-  - [ ] Signal Filtering
-  - [ ] Signal Classification
-- [ ] Robot Controling 
-  - [ ] Signal Classes -> Robot Task Commands
-  - [X] Robot Task Scripts (Forward, turn left and turn right)
-
